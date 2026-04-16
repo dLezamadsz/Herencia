@@ -15,6 +15,10 @@ namespace Herencia
         {
             this.nombre = n;
         }
+        public string GetName()
+        {
+            return nombre;
+        }
         public abstract float Area();
     }
 }
