@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|solutionrelative:figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\cuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|solutionrelative:cuadrado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|solutionrelative:circulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1F91F226-D955-4FCB-8BAF-FE81AAD263FC}|Herencia.csproj|solutionrelative:figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,19 +38,20 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "Figura.cs",
               "DocumentMoniker": "C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\Figura.cs",
               "RelativeDocumentMoniker": "Figura.cs",
               "ToolTip": "C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\Figura.cs",
               "RelativeToolTip": "Figura.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-13T20:00:49.236Z"
+              "WhenOpened": "2026-04-13T20:00:49.236Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Circulo.cs",
               "DocumentMoniker": "C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\Circulo.cs",
               "RelativeDocumentMoniker": "Circulo.cs",
@@ -62,7 +63,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Triangulo.cs",
               "DocumentMoniker": "C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\Triangulo.cs",
               "RelativeDocumentMoniker": "Triangulo.cs",
@@ -74,7 +75,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Cuadrado.cs",
               "DocumentMoniker": "C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\Cuadrado.cs",
               "RelativeDocumentMoniker": "Cuadrado.cs",
@@ -86,7 +87,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Rectangulo.cs",
               "DocumentMoniker": "C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\Rectangulo.cs",
               "RelativeDocumentMoniker": "Rectangulo.cs",
@@ -104,7 +105,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Diana\\Desktop\\2026-1\\ejercicios\\Herencia\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCIAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-13T19:24:48.893Z",
               "EditorCaption": ""

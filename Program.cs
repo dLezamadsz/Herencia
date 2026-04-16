@@ -33,18 +33,38 @@ namespace Herencia
             if (n == "1")
             {
                 //Rectángulo
+                Console.WriteLine("Ingresa la base:");
+                float b = int.Parse(Console.ReadLine());
+                Console.WriteLine("Ingresa la altura:");
+                float h = int.Parse(Console.ReadLine());
+                Rectangulo rect = new Rectangulo("Rectángulo",b,h);
+                figuras.Add(rect);
             }
             else if(n == "2")
             {
                 //Cuadrado
+                Console.WriteLine("Ingresa el lado:");
+                float l = int.Parse(Console.ReadLine());
+                Cuadrado cuad = new Cuadrado("Cuadrado",l);
+                figuras.Add(cuad);
             }
             else if (n == "3")
             {
                 //Círculo
+                Console.WriteLine("Ingresa el radio:");
+                float r = int.Parse(Console.ReadLine());
+                Circulo circ = new Circulo("Círculo", r);
+                figuras.Add(circ);
             }
             else if (n == "4")
             {
                 //Triángulo
+                Console.WriteLine("Ingresa la base:");
+                float b = int.Parse(Console.ReadLine());
+                Console.WriteLine("Ingresa la altura:");
+                float h = int.Parse(Console.ReadLine());
+                Triangulo tri = new Triangulo("Triángulo", b, h);
+                figuras.Add(tri);
             }
             else
             {
@@ -57,7 +77,7 @@ namespace Herencia
         {
             for(int i = 0; i < figuras.Count; i++)
             {
-                Console.WriteLine($"1. {figuras[i].GetName()} - Área: {figuras[i].Area()}u^2");
+                Console.WriteLine($"{i}. {figuras[i].GetName()} - Área: {figuras[i].Area()}u^2");
             }
         }
     }
